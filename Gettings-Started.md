@@ -1,5 +1,3 @@
-## Getting started
-     
 #### 1. [Flutter Environment Setup](https://flutter.dev/docs/get-started/install)
 
 #### 2. Clone the repo
