@@ -21,8 +21,9 @@ $ cd flutter_twitter_clone/
 3. Enable the Firebase Database
 * Go to the Firebase Console
 * Click "Database" in the left-hand menu
-* Click the Realtime "Create Database" button
-* Select "Start in test mode" and "Enable"
+* Click the "Create Database" button
+* It will prompt you to set up, rules, for the sake of simplicity, let us choose test mode, for now.
+* On the next screen select any of the locations you prefer.
 
 4. (skip if not running on Android)
 
@@ -37,7 +38,7 @@ keytool -exportcert -list -v \
 * In the Firebase console, in the settings of your Android app, add your SHA-1 key by clicking "Add Fingerprint".
 
 
-5. Add "Storage" to your Firebase project (otherwise storing images do not work)
+5. Enable firebase storage (otherwise storing images will not work)
 6. Add "FcmServerKey" to Firebase Remote Config
    Follow below steps to get FCM server key.
 * Open your project in firebase.
