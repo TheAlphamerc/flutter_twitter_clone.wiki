@@ -57,11 +57,11 @@ keytool -exportcert -list -v \
 * Add below json to default value field.
 
  
-`json
+```json
      {
           "key": "FCM server key here"
      } 
-`
+```
 
 Check below firebase config screenshot
 
