@@ -67,6 +67,19 @@ Check below firebase config screenshot
 
 <img width="1245" alt="Screenshot 2020-05-04 at 5 18 04 PM" src="https://user-images.githubusercontent.com/37103237/80962801-5a6c3400-8e2b-11ea-933c-fa2673f4b2e4.png">
 
+7 Add another parameter in remote config to get latest app version
+* Open `Remote Config` section in fireabse
+* Add `appVersion`  as parameter key and below json in Default value.
+* Copy app version from pubspec.yaml file from project
+ 
+ ``` json
+  {
+    "key": "1.0.0"
+  } 
+```
+
+ After adding app version key click on Publish Change button
+
 * Download google-services.json 
 * place `google-services.json` into `/android/app/`.
 
