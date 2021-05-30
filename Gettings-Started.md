@@ -1,5 +1,7 @@
 #### 1. [Flutter Environment Setup](https://flutter.dev/docs/get-started/install)
 
+> **Note**: Flutter sdk version `2.0.5` is recommended to run project
+
 #### 2. Clone the repo
 
 ```sh
