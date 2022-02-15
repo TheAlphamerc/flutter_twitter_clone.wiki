@@ -69,18 +69,27 @@ Check below firebase config screenshot
 
 <img width="1245" alt="Screenshot 2020-05-04 at 5 18 04 PM" src="https://user-images.githubusercontent.com/37103237/80962801-5a6c3400-8e2b-11ea-933c-fa2673f4b2e4.png">
 
-7 Add another parameter in remote config to get latest app version
-* Open `Remote Config` section in fireabse
-* Add `appVersion`  as parameter key and below json in Default value.
-* Copy app version from pubspec.yaml file from project
+7 Add another parameter in remote config to get the latest app version and supported builds
+> This step is optional for development mode. 
+* Open `Remote Config` section in fireabse.
+* Add `supportedBuild`  as parameter key and below JSON in Default value.
+* Copy app version and build no. from pubspec.yaml 
  
+<img width="711" alt="Screenshot 2022-02-15 at 6 04 15 PM" src="https://user-images.githubusercontent.com/37103237/154063327-f9a52403-33d9-4bbb-b30f-2f2fbbf35a72.png">
+
+Replace `<App version>` and `<Build no.>` in below JSON content with actual value and add this in default value field as per below screenshot.
+
  ``` json
   {
-    "key": "1.0.0"
-  } 
+    "name":"<App Version>",
+    "versions":[<Build no.>]
+   }
 ```
+![Screenshot 2022-02-15 at 5 56 48 PM](https://user-images.githubusercontent.com/37103237/154062509-206d9f90-1aa0-4f46-8d28-13a4a1c7ff60.png)
 
- After adding app version key click on Publish Change button
+
+ After adding `supportedBuild` key click on Publish Change button
+
 
 * Download google-services.json 
 * place `google-services.json` into `/android/app/`.
